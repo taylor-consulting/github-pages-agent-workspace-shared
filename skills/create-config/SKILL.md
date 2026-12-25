@@ -30,6 +30,8 @@ Use this skill when setting up the agent workspace for a new Jekyll site or when
    - `site.timezone`: From `timezone` in _config.yml
    - `blog.posts_dir`: Usually `docs/_posts`
    - `blog.drafts_dir`: Usually `docs/_drafts`
+   - `blog.categories`: Derive from the `categories:` already used by existing posts in `blog.posts_dir`, most frequent first. If there are no posts yet, ask the user — never leave the template's `"list of categories"` placeholder in place.
+   - `blog.default_tags`: Derive from the most common tags in existing posts, or ask.
    - `pages.pages_dir`: Usually `docs/_pages`
    - `git.main_branch`: Check current git branch or default to `main`
    - `github.owner`: Extract from git remote URL
