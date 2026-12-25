@@ -20,9 +20,11 @@ Read `.agent/skills/add-blog-post/SKILL.md` before starting.
 
 3. **Write the post** — Create the file with complete front matter and body content following the skill guidelines. For book reviews, structure as: intro → summary → key concepts → notable quotes → personal takeaway.
 
-4. **Create the file** — Write to `docs/_posts/YYYY-MM-DD-slug.md`
+4. **Create the file** — Write to `docs/_posts/YYYY-MM-DD-slug.md`, or `docs/_drafts/slug.md` for a draft (no date prefix, keep `date:` in front matter).
 
-5. **Confirm with the user** — Show the file path and the front matter block. Ask if they want any revisions before committing.
+5. **Validate** — Run `python3 scripts/check-post.py <path>` from the repo root and fix any errors.
+
+6. **Confirm with the user** — Show the file path and the front matter block. Ask if they want any revisions before committing.
 
 // turbo
-6. **Optionally stage the file** — Run `git add {blog.posts_dir}/YYYY-MM-DD-slug.md` from the repo root if the user confirms they are ready to commit.
+7. **Optionally stage the file** — Run `git add {blog.posts_dir}/YYYY-MM-DD-slug.md` from the repo root if the user confirms they are ready to commit.
